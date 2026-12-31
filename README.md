@@ -99,3 +99,5 @@ Các lệnh chạy local, CI, cấu hình và cleanup nằm trong `docs/` và `s
 Runtime artifacts như `data/`, `exports/`, `backups/`, Airflow logs, cache và
 Docker volumes không phải là mã nguồn. Không dùng `docker compose down -v` nếu
 muốn giữ dữ liệu PostgreSQL và Redis cache.
+
+<!-- docs: minor README touch -->
